@@ -1,0 +1,123 @@
+/* Component styling (buttons, inputs, cards, tables) comes from Angular Material.
+   This file only holds page-level layout that Material doesn't own. */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+}
+
+/* Auth pages: login, register, forgot/reset password */
+.auth-page {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.auth-form mat-form-field {
+  width: 100%;
+}
+
+.submit-button {
+  margin-top: 0.5rem;
+  min-height: 36px;
+}
+
+.auth-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+  padding: 0 1rem 1rem;
+}
+
+.hint-text {
+  color: var(--mat-sys-on-surface-variant);
+  font-size: 0.875rem;
+  margin-top: 0;
+}
+
+/* App pages: employee list/form */
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+.table-container {
+  background: var(--mat-sys-surface-container-low);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-container table {
+  width: 100%;
+}
+
+.row-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.no-data {
+  text-align: center;
+  padding: 2rem 0 !important;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.form-card {
+  max-width: 560px;
+}
+
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.employee-form mat-form-field {
+  width: 100%;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
